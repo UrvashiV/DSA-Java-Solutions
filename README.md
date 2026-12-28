@@ -81,6 +81,7 @@ This repository is actively updated as part of my daily DSA practice journey.
 | [2780-minimum-index-of-a-valid-split](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/2780-minimum-index-of-a-valid-split) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3160-find-the-number-of-distinct-colors-among-the-balls](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3160-find-the-number-of-distinct-colors-among-the-balls) |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 ## String
 |  |
 | ------- |
@@ -107,6 +108,7 @@ This repository is actively updated as part of my daily DSA practice journey.
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 ## Sorting
 |  |
 | ------- |
@@ -140,6 +142,7 @@ This repository is actively updated as part of my daily DSA practice journey.
 | [2364-count-number-of-bad-pairs](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/2364-count-number-of-bad-pairs) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/2780-minimum-index-of-a-valid-split) |
 | [3160-find-the-number-of-distinct-colors-among-the-balls](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3160-find-the-number-of-distinct-colors-among-the-balls) |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 ## Trie
 |  |
 | ------- |
@@ -215,12 +218,14 @@ This repository is actively updated as part of my daily DSA practice journey.
 | [1441-build-an-array-with-stack-operations](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2390-removing-stars-from-a-string](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/2390-removing-stars-from-a-string) |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0907-sum-of-subarray-minimums) |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 ## Data Stream
 |  |
 | ------- |
