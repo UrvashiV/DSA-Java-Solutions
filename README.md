@@ -128,6 +128,7 @@ This repository is actively updated as part of my daily DSA practice journey.
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0456-132-pattern](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0456-132-pattern) |
 | [0648-replace-words](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0648-replace-words) |
 | [0739-daily-temperatures](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0781-rabbits-in-forest](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0781-rabbits-in-forest) |
@@ -169,6 +170,7 @@ This repository is actively updated as part of my daily DSA practice journey.
 ## Ordered Set
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0456-132-pattern) |
 | [2336-smallest-number-in-infinite-set](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/2336-smallest-number-in-infinite-set) |
 ## Simulation
 |  |
@@ -208,6 +210,7 @@ This repository is actively updated as part of my daily DSA practice journey.
 | [0150-evaluate-reverse-polish-notation](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0456-132-pattern](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0456-132-pattern) |
 | [0739-daily-temperatures](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0907-sum-of-subarray-minimums) |
@@ -222,6 +225,7 @@ This repository is actively updated as part of my daily DSA practice journey.
 ## Monotonic Stack
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0456-132-pattern) |
 | [0739-daily-temperatures](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0907-sum-of-subarray-minimums) |
@@ -242,4 +246,8 @@ This repository is actively updated as part of my daily DSA practice journey.
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Binary Search
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/UrvashiV/DSA-Java-Solutions/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
